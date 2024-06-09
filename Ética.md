@@ -63,10 +63,31 @@ Desde la ética, no se puede retener de manera forzosa a un cliente mediante neg
 # Parte 2
 
 ## Enumerar los pasos para que el programa sea parte del Registro Nacional de software.
+Para registrar un software en el **Registro Nacional de Derecho de Autor** en Argentina, sigue estos pasos:
 
-Requerimientos Legales y Funcionales de Mellon MUSIC. Requerimientos Legales para el Código Programado y las Bases de Datos
+1. **Preparación de Documentos**:
+   - Reunir los siguientes documentos:
+     - **Copia completa del software**: Incluye el código fuente y cualquier documentación relevante.
+     - **Descripción breve del software**: Explica su funcionalidad y características.
 
+2. **Pago de Tasas**:
+   - Realizar el pago de las tasas correspondientes:
+     - **Trámite**: $2500 al Fondo Cooperador Ley 23.412 DNDA-CESSI.
+     - **Tasa por Depósito**: 0.2% del costo del ejemplar (mínimo $4.11) al Fondo Nacional de las Artes.
 
+3. **Datos de la Obra**:
+   - Proporcionar la siguiente información:
+     - **Autor o Coordinador**: Número de CUIL/CUIT.
+     - **Descripción del Software**: Calificación y breve descripción.
+     - **Titularidad**: Datos del titular (nombre completo, CUIL/CUIT, etc.).
+
+4. **Ingresar al Sistema TAD**:
+   - Accede al **Sistema TAD** para la inscripción de obra publicada – Software.
+   - Completa los datos requeridos.
+   - Sube la documentación obligatoria y complementaria.
+   - El sistema generará un número de expediente electrónico.
+
+La obra debe estar **publicada** antes de iniciar el trámite y deberás anotar el numero de expediente electrónico para tenerlo presente ante cualquier consulta en la DNA (Dirección Nacional del Derecho de Autor)
 ## Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software
 
 ### Confidencialidad y Protección de Datos:
