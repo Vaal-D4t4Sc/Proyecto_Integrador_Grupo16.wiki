@@ -7,14 +7,14 @@ Los empleados son contratados por la empresa para llevar a cabo tareas específi
 Fundadores: nace de 4 amigos, socios y programadores con el fin de ser una alternativa mejor a plataformas ya conocidas, haciendo énfasis en la industria musical Argentina. 
 
 Compuesta por nuestro equipo 
-•	* CEO: Valentina Pich 
-* •	Socios: Lucas Ledesma, Numa de Agostini, Francisco Oviedo. 
-* •	Equipo: Programadores-desarrollador de software, diseñador ux-ui, gestión de base de datos, marketing, integración de sistemas (ciberseguridad).
+	* CEO: Valentina Pich 
+* 	Socios: Lucas Ledesma, Numa de Agostini, Francisco Oviedo. 
+* 	Equipo: Programadores-desarrollador de software, diseñador ux-ui, gestión de base de datos, marketing, integración de sistemas (ciberseguridad).
 o	* Vale: marketing 
-* o	Numa: desarrollador de software 
-* o	Lucas: ciberseguridad 
-* o	Fran: ux-ui 
-* o	Dylan: gestión de base de datos
+* 	Numa: desarrollador de software 
+* 	Lucas: ciberseguridad 
+* 	Fran: ux-ui 
+* 	Dylan: gestión de base de datos
 
 
 ## 2.	Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.
